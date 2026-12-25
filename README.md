@@ -18,5 +18,12 @@ Under development
 ## Development environment
 
 - Python 3.13.7
-- Visual Studio
+- Visual Studio code
 - Git and GitHub
+
+## Development Workflow
+
+This project uses Git for version control.
+
+New features are developed on separate branches
+before being merged into the main branch.
