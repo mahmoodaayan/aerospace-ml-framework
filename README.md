@@ -14,3 +14,9 @@ A python-based machine learning framework for aerospace engineering prediction, 
 ## Project Status
 
 Under development
+
+## Development environment
+
+- Python 3.13.7
+- Visual Studio
+- Git and GitHub
