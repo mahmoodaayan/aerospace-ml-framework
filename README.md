@@ -9,7 +9,7 @@ A python-based machine learning framework for aerospace engineering prediction, 
 - Implement machine learning algorithms from scratch.
 - Analyse aerospace engineering datasets.
 - Compare machine learning model performance.
-- Develop reproducible computational expermients.
+- Develop reproducible computational experiments.
 
 ## Project Status
 
